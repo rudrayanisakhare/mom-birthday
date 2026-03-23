@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Mom ❤️</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      font-family: 'Segoe UI', sans-serif;
+    }
+  </style>
+</head>
+<body class="flex items-center justify-center min-h-screen text-center text-white">
+
+  <div class="bg-white/20 backdrop-blur-lg p-10 rounded-3xl shadow-2xl max-w-2xl">
+    <h1 class="text-4xl font-bold mb-4">Happy Birthday Mom 🎂</h1>
+
+    <p class="text-lg leading-relaxed">
+      Dear Mom,<br><br>
+
+      From both of us, we just want to say… we love you. Always have, always will. ❤️<br><br>
+
+      We miss you so much — more than words can ever explain.
+      We miss everything… from you waking us up in the morning,
+      making our lunch, complaining about the menu 😄,
+      fixing random WiFi issues, calling us for the smallest things,
+      and even those simple goodnight wishes.
+      Those little moments mean the world to us.
+
+      <br><br>
+
+      Even though we can't be there with you this birthday,
+      we are sending all our love your way.
+
+      We wish you happiness, good health, and that all your dreams come true. ✨
+
+      <br><br>
+
+      And we truly hope… that next birthday, we’ll be right there with you. 🤍
+
+      <br><br>
+
+      With all our love,<br>
+      Your kids 💕
+    </p>
+
+    <button onclick="showSurprise()" class="mt-6 px-6 py-3 bg-pink-500 hover:bg-pink-600 rounded-full text-white font-semibold transition">
+      Click for a Surprise 🎁
+    </button>
+
+    <p id="surprise" class="mt-4 text-xl hidden">🎉 We love you endlessly, Mom! 🎉</p>
+  </div>
+
+  <script>
+    function showSurprise() {
+      document.getElementById('surprise').classList.remove('hidden');
+    }
+  </script>
+
+</body>
+</html>
